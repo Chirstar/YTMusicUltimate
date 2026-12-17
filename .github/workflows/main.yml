@@ -27,8 +27,7 @@ concurrency:
 jobs:
   build:
     name: Build YTMusicUltimate
-    runs-on: macos-15-intel
-    permissions:
+    runs-on: macos-15
       contents: write
 
     steps:
